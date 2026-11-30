@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Adam Crypto News: cryptocurrency news, Bitcoin, trading education and blockchain technology.">
+<title>Adam Crypto News | Crypto & Blockchain</title>
+<style>
+:root {
+  --bg:#080f1c;
+  --panel:#101c2d;
+  --panel2:#14243a;
+  --green:#16c784;
+  --text:#f1f5f9;
+  --muted:#94a3b8;
+  --border:#26364a;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+.container {width:90%;max-width:1150px;margin:auto}
+header {
+  position:sticky;top:0;z-index:10;
+  background:#080f1cf2;
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(12px);
+}
+.nav {
+  min-height:72px;display:flex;
+  align-items:center;justify-content:space-between;
+  gap:15px;flex-wrap:wrap;
+}
+.logo {font-size:19px;font-weight:800}
+.logo span {color:var(--green)}
+nav {display:flex;gap:20px;flex-wrap:wrap}
+nav a {font-size:13px;color:var(--muted)}
+nav a:hover {color:var(--green)}
+.hero {padding:75px 0 55px}
+.hero-grid {
+ display:grid;grid-template-columns:1.4fr 1fr;
+ gap:35px;align-items:center;
+}
+.tag {
+ color:var(--green);font-size:12px;
+ font-weight:bold;letter-spacing:2px;
+}
+h1 {font-size:clamp(36px,6vw,62px);line-height:1.1;margin:18px 0}
+h1 span {color:var(--green)}
+.hero p,.muted {color:var(--muted)}
+.btn {
+ display:inline-block;background:var(--green);
+ color:#06140e;padding:12px 20px;
+ border-radius:8px;font-weight:bold;
+ margin-top:22px;
+}
+.hero-card {
+ background:linear-gradient(145deg,#142c42,#101c2d);
+ border:1px solid var(--border);
+ padding:25px;border-radius:18px;
+}
+.hero-card h3 {margin-bottom:15px}
+.market-mini {
+ display:flex;justify-content:space-between;
+ padding:13px 0;border-bottom:1px solid var(--border);
+}
+.market-mini:last-child {border:0}
+.positive {color:var(--green)}
+.negative {color:#ff6b6b}
+section {padding:55px 0}
+.section-title {font-size:28px;margin-bottom:8px}
+.section-desc {color:var(--muted);margin-bottom:25px}
+.market-grid {
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:15px;
+}
+.card {
+ background:var(--panel);
+ border:1px solid var(--border);
+ border-radius:13px;padding:19px;
+}
+.coin-name {color:var(--muted);font-size:13px}
+.price {font-size:25px;font-weight:bold;margin:8px 0}
+.change {font-size:13px}
+.news-grid {
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:17px;
+}
+.news-card {min-height:205px;display:flex;flex-direction:column}
+.news-icon {font-size:30px;margin-bottom:12px}
+.news-card h3 {font-size:18px;margin-bottom:9px}
+.news-card p {color:var(--muted);font-size:14px}
+.news-card a {color:var(--green);margin-top:auto;padding-top:15px;font-size:13px}
+.learn-grid {
+ display:grid;grid-template-columns:repeat(3,1fr);gap:16px
+}
+.learn-card h3 {margin:12px 0 7px}
+.learn-card p {color:var(--muted);font-size:14px}
+.research {
+ background:linear-gradient(130deg,#112c2b,#101c2d);
+ border:1px solid #245447;
+ padding:28px;border-radius:16px;
+}
+.research ul {padding-left:20px;color:var(--muted);margin-top:12px}
+.research li {padding:5px 0}
+footer {
+ border-top:1px solid var(--border);
+ padding:30px 0;color:var(--muted);
+ text-align:center;font-size:13px;
+}
+.notice {font-size:12px;color:var(--muted);margin-top:18px}
+#status {font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:750px) {
+ .hero-grid {grid-template-columns:1fr}
+ .market-grid {grid-template-columns:repeat(2,1fr)}
+ .news-grid,.learn-grid {grid-template-columns:1fr}
+ nav {gap:12px}
+}
+@media(max-width:380px) {
+ .market-grid {grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="container nav">
+  <a class="logo" href="#">ADAM <span>CRYPTO NEWS</span></a>
+  <nav>
+   <a href="#home">Home</a>
+   <a href="#markets">Markets</a>
+   <a href="#news">News</a>
+   <a href="#learn">Education</a>
+   <a href="#research">Research</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="tag">YOUR CRYPTO INFORMATION HUB</div>
+   <h1>Understand Crypto.<br>Follow <span>The Future.</span></h1>
+   <p>
+    Explore cryptocurrency markets, Bitcoin news,
+    trading knowledge, token research and blockchain
+    technology — all in one place.
+   </p>
+   <a class="btn" href="#markets">Explore Crypto Markets →</a>
+  </div>
+  <div class="hero-card">
+   <h3>📊 Market Overview</h3>
+   <div class="market-mini">
+    <span>₿ Bitcoin</span><strong id="hero-btc">Loading...</strong>
+   </div>
+   <div class="market-mini">
+    <span>Ξ Ethereum</span><strong id="hero-eth">Loading...</strong>
+   </div>
+   <div class="market-mini">
+    <span>◎ Solana</span><strong id="hero-sol">Loading...</strong>
+   </div>
+   <p id="status">Connecting to market data...</p>
+  </div>
+ </div>
+</section>
+
+<section id="markets">
+ <div class="container">
+  <h2 class="section-title">Crypto Market Prices</h2>
+  <p class="section-desc">
+   Cryptocurrency prices in US dollars. Data provided by CoinGecko.
+  </p>
+  <div class="market-grid">
+   <div class="card">
+    <div class="coin-name">Bitcoin · BTC</div>
+    <div class="price" id="btc-price">Loading...</div>
+    <div class="change" id="btc-change">--</div>
+   </div>
+   <div class="card">
+    <div class="coin-name">Ethereum · ETH</div>
+    <div class="price" id="eth-price">Loading...</div>
+    <div class="change" id="eth-change">--</div>
+   </div>
+   <div class="card">
+    <div class="coin-name">Solana · SOL</div>
+    <div class="price" id="sol-price">Loading...</div>
+    <div class="change" id="sol-change">--</div>
+   </div>
+   <div class="card">
+    <div class="coin-name">BNB · BNB</div>
+    <div class="price" id="bnb-price">Loading...</div>
+    <div class="change" id="bnb-change">--</div>
+   </div>
+  </div>
+  <p class="notice">Prices are indicative and may be delayed. Always verify before making financial decisions.</p>
+ </div>
+</section>
+
+<section id="news">
+ <div class="container">
+  <h2 class="section-title">Crypto News & Updates</h2>
+  <p class="section-desc">
+   Follow trusted sources for cryptocurrency and blockchain developments.
+  </p>
+  <div class="news-grid">
+   <article class="card news-card">
+    <div class="news-icon">₿</div>
+    <h3>Bitcoin News</h3>
+    <p>Follow Bitcoin network developments, adoption, market news and updates.</p>
+    <a href="https://www.coindesk.com/" target="_blank" rel="noopener">Read Bitcoin news →</a>
+   </article>
+   <article class="card news-card">
+    <div class="news-icon">⛓️</div>
+    <h3>Blockchain Technology</h3>
+    <p>Discover blockchain innovations, smart contracts and decentralized applications.</p>
+    <a href="https://ethereum.org/en/" target="_blank" rel="noopener">Explore Ethereum →</a>
+   </article>
+   <article class="card news-card">
+    <div class="news-icon">📈</div>
+    <h3>Crypto Market Updates</h3>
+    <p>Keep up with market movements, digital assets and industry developments.</p>
+    <a href="https://cointelegraph.com/" target="_blank" rel="noopener">Read market news →</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="learn">
+ <div class="container">
+  <h2 class="section-title">Trading & Crypto Education</h2>
+  <p class="section-desc">Build your knowledge one lesson at a time.</p>
+  <div class="learn-grid">
+   <article class="card learn-card">
+    <div class="news-icon">📚</div>
+    <h3>Trading Basics</h3>
+    <p>Understand trading pairs, market orders, limit orders, support and resistance.</p>
+   </article>
+   <article class="card learn-card">
+    <div class="news-icon">🔍</div>
+    <h3>Token Fundamentals</h3>
+    <p>Learn token supply, market capitalization, tokenomics and project research.</p>
+   </article>
+   <article class="card learn-card">
+    <div class="news-icon">⛓️</div>
+    <h3>Blockchain Learning</h3>
+    <p>Understand decentralization, consensus mechanisms, wallets and smart contracts.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="research">
+ <div class="container">
+  <div class="research">
+   <div class="tag">RESEARCH BEFORE YOU INVEST</div>
+   <h2 class="section-title">How to Research a Crypto Token</h2>
+   <p class="muted">A simple checklist for understanding a cryptocurrency project.</p>
+   <ul>
+    <li>Understand the project's purpose and utility.</li>
+    <li>Check total supply and circulating supply.</li>
+    <li>Study token distribution and vesting schedules.</li>
+    <li>Investigate the development team and community.</li>
+    <li>Review blockchain activity and liquidity.</li>
+    <li>Understand the risks before making a decision.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <h3>ADAM <span style="color:#16c784">CRYPTO NEWS</span></h3>
+  <p>Trade • Learn • Understand</p>
+  <p class="notice">
+   Educational information only. Nothing on this website
+   is financial advice or a recommendation to buy or sell.
+   Cryptocurrency involves risk.
+  </p>
+  <p style="margin-top:15px">© 2026 Adam Crypto News. All rights reserved.</p>
+ </div>
+</footer>
+
+<script>
+const coins = [
+ {id:"bitcoin",key:"btc"},
+ {id:"ethereum",key:"eth"},
+ {id:"solana",key:"sol"},
+ {id:"binancecoin",key:"bnb"}
+];
+
+function money(value) {
+ return new Intl.NumberFormat("en-US",{
+  style:"currency",currency:"USD",
+  maximumFractionDigits:value < 1 ? 5 : 2
+ }).format(value);
+}
+
+async function loadPrices() {
+ const status = document.getElementById("status");
+ try {
+  const ids = coins.map(c=>c.id).join(",");
+  const url = "https://api.coingecko.com/api/v3/simple/price"
+   + "?ids="+ids
+   + "&vs_currencies=usd"
+   + "&include_24hr_change=true";
+
+  const response = await fetch(url);
+  if(!response.ok) throw new Error("Market data unavailable");
+  const data = await response.json();
+
+  coins.forEach(coin=>{
+   const item = data[coin.id];
+   if(!item || typeof item.usd !== "number") return;
+
+   const price = money(item.usd);
+   const change = item.usd_24h_change;
+   const changeText = typeof change === "number"
+    ? (change >= 0 ? "+" : "")+change.toFixed(2)+"%"
+    : "Unavailable";
+
+   document.getElementById(coin.key+"-price").textContent=price;
+   const changeEl=document.getElementById(coin.key+"-change");
+   changeEl.textContent=changeText+" (24h)";
+   changeEl.className="change "+(change>=0?"positive":"negative");
+   if(coin.key==="btc") document.getElementById("hero-btc").textContent=price;
+   if(coin.key==="eth") document.getElementById("hero-eth").textContent=price;
+   if(coin.key==="sol") document.getElementById("hero-sol").textContent=price;
+  });
+
+  status.textContent="Market data updated: "+new Date().toLocaleTimeString();
+ } catch(error) {
+  status.textContent="Unable to load prices. Please refresh later.";
+  console.error(error);
+ }
+}
+
+loadPrices();
+setInterval(loadPrices,60000);
+</script>
+</body>
+</html>
