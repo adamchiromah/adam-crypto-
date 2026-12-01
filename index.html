@@ -341,9 +341,90 @@ async function loadPrices() {
   console.error(error);
  }
 }
+  
+async function loadFreePrices() {
+  const status = document.getElementById("status");
 
-loadPrices();
-setInterval(loadPrices,60000);
+  try {
+    const url =
+      "https://data-api.binance.vision/api/v3/ticker/24hr" +
+      "?symbols=%5B%22BTCUSDT%22,%22ETHUSDT%22,%22SOLUSDT%22,%22BNBUSDT%22%5D";
+
+    const response = await fetch(url, {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("Market data unavailable");
+    }
+
+    const tickers = await response.json();
+
+    const coinKeys = {
+      BTCUSDT: "btc",
+      ETHUSDT: "eth",
+      SOLUSDT: "sol",
+      BNBUSDT: "bnb"
+    };
+
+    tickers.forEach(ticker => {
+      const key = coinKeys[ticker.symbol];
+      if (!key) return;
+
+      const price = Number(ticker.lastPrice);
+      const change = Number(ticker.priceChangePercent);
+
+      if (!Number.isFinite(price) ||
+          !Number.isFinite(change)) return;
+
+      document.getElementById(key + "-price")
+        .textContent = money(price);
+
+      const changeEl =
+        document.getElementById(key + "-change");
+
+      changeEl.textContent =
+        (change >= 0 ? "+" : "") +
+        change.toFixed(2) + "% (24h)";
+
+      changeEl.className =
+        "change " +
+        (change >= 0 ? "positive" : "negative");
+
+      if (key === "btc") {
+        document.getElementById("hero-btc")
+          .textContent = money(price);
+      }
+
+      if (key === "eth") {
+        document.getElementById("hero-eth")
+          .textContent = money(price);
+      }
+
+      if (key === "sol") {
+        document.getElementById("hero-sol")
+          .textContent = money(price);
+      }
+    });
+
+    status.textContent =
+      "Market data updated: " +
+      new Date().toLocaleTimeString() +
+      " | Binance";
+
+  } catch (error) {
+    status.textContent =
+      "Unable to load market prices. Please try again.";
+
+    console.error(error);
+  }
+  }
+  async function loadFreePrices() {
+  // Your complete new function
+}
+
+loadFreePrices();
+setInterval(loadFreePrices,300000);
 </script>
 </body>
 </html>
