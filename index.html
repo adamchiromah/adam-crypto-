@@ -341,10 +341,6 @@ async function loadPrices() {
   console.error(error);
  }
 }
-  
-async function loadFreePrices() {
-  const status = document.getElementById("status");
-
   try {
     const url =
       "https://data-api.binance.vision/api/v3/ticker/24hr" +
@@ -419,12 +415,6 @@ async function loadFreePrices() {
     console.error(error);
   }
   }
-  async function loadFreePrices() {
-  // your complete new function
-}
-
-Add live crypto market prices and news.
-
 loadFreePrices();
 setInterval(loadFreePrices,300000);
 </script>
