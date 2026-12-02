@@ -303,7 +303,6 @@ function money(value) {
  }).format(value);
 }
 
-async function loadPrices() {
  const status = document.getElementById("status");
  try {
   const ids = coins.map(c=>c.id).join(",");
@@ -413,8 +412,6 @@ async function loadPrices() {
       "Unable to load market prices. Please try again.";
 
     console.error(error);
-  }
-  }
 loadFreePrices();
 setInterval(loadFreePrices,300000);
 </script>
