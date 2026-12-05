@@ -2,385 +2,156 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Adam Crypto News: cryptocurrency news, Bitcoin, trading education and blockchain technology.">
-<title>Adam Crypto News | Crypto & Blockchain</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adam Crypto News: live cryptocurrency prices, market charts, education and token research.">
+<meta name="theme-color" content="#080f1c">
+<title>Adam Crypto News | Crypto Markets, News & Research</title>
 <style>
-:root {
-  --bg:#080f1c;
-  --panel:#101c2d;
-  --panel2:#14243a;
-  --green:#16c784;
-  --text:#f1f5f9;
-  --muted:#94a3b8;
-  --border:#26364a;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial,sans-serif;
-  line-height:1.6;
-}
-a {color:inherit;text-decoration:none}
-.container {width:90%;max-width:1150px;margin:auto}
-header {
-  position:sticky;top:0;z-index:10;
-  background:#080f1cf2;
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(12px);
-}
-.nav {
-  min-height:72px;display:flex;
-  align-items:center;justify-content:space-between;
-  gap:15px;flex-wrap:wrap;
-}
-.logo {font-size:19px;font-weight:800}
-.logo span {color:var(--green)}
-nav {display:flex;gap:20px;flex-wrap:wrap}
-nav a {font-size:13px;color:var(--muted)}
-nav a:hover {color:var(--green)}
-.hero {padding:75px 0 55px}
-.hero-grid {
- display:grid;grid-template-columns:1.4fr 1fr;
- gap:35px;align-items:center;
-}
-.tag {
- color:var(--green);font-size:12px;
- font-weight:bold;letter-spacing:2px;
-}
-h1 {font-size:clamp(36px,6vw,62px);line-height:1.1;margin:18px 0}
-h1 span {color:var(--green)}
-.hero p,.muted {color:var(--muted)}
-.btn {
- display:inline-block;background:var(--green);
- color:#06140e;padding:12px 20px;
- border-radius:8px;font-weight:bold;
- margin-top:22px;
-}
-.hero-card {
- background:linear-gradient(145deg,#142c42,#101c2d);
- border:1px solid var(--border);
- padding:25px;border-radius:18px;
-}
-.hero-card h3 {margin-bottom:15px}
-.market-mini {
- display:flex;justify-content:space-between;
- padding:13px 0;border-bottom:1px solid var(--border);
-}
-.market-mini:last-child {border:0}
-.positive {color:var(--green)}
-.negative {color:#ff6b6b}
-section {padding:55px 0}
-.section-title {font-size:28px;margin-bottom:8px}
-.section-desc {color:var(--muted);margin-bottom:25px}
-.market-grid {
- display:grid;grid-template-columns:repeat(4,1fr);
- gap:15px;
-}
-.card {
- background:var(--panel);
- border:1px solid var(--border);
- border-radius:13px;padding:19px;
-}
-.coin-name {color:var(--muted);font-size:13px}
-.price {font-size:25px;font-weight:bold;margin:8px 0}
-.change {font-size:13px}
-.news-grid {
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:17px;
-}
-.news-card {min-height:205px;display:flex;flex-direction:column}
-.news-icon {font-size:30px;margin-bottom:12px}
-.news-card h3 {font-size:18px;margin-bottom:9px}
-.news-card p {color:var(--muted);font-size:14px}
-.news-card a {color:var(--green);margin-top:auto;padding-top:15px;font-size:13px}
-.learn-grid {
- display:grid;grid-template-columns:repeat(3,1fr);gap:16px
-}
-.learn-card h3 {margin:12px 0 7px}
-.learn-card p {color:var(--muted);font-size:14px}
-.research {
- background:linear-gradient(130deg,#112c2b,#101c2d);
- border:1px solid #245447;
- padding:28px;border-radius:16px;
-}
-.research ul {padding-left:20px;color:var(--muted);margin-top:12px}
-.research li {padding:5px 0}
-footer {
- border-top:1px solid var(--border);
- padding:30px 0;color:var(--muted);
- text-align:center;font-size:13px;
-}
-.notice {font-size:12px;color:var(--muted);margin-top:18px}
-#status {font-size:12px;color:var(--muted);margin-top:10px}
-@media(max-width:750px) {
- .hero-grid {grid-template-columns:1fr}
- .market-grid {grid-template-columns:repeat(2,1fr)}
- .news-grid,.learn-grid {grid-template-columns:1fr}
- nav {gap:12px}
-}
-@media(max-width:380px) {
- .market-grid {grid-template-columns:1fr}
-}
+:root{--bg:#080f1c;--panel:#101c2d;--green:#16c784;--text:#f1f5f9;--muted:#94a3b8;--border:#26364a;--red:#ff6b6b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}
+.container{width:90%;max-width:1150px;margin:auto}header{position:sticky;top:0;z-index:10;background:#080f1cf2;border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.logo{font-size:19px;font-weight:800}.logo span,.green{color:var(--green)}
+nav{display:flex;gap:17px;flex-wrap:wrap}nav a{font-size:13px;color:var(--muted)}nav a:hover{color:var(--green)}
+.hero{padding:70px 0 55px}.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:35px;align-items:center}
+.tag{color:var(--green);font-size:12px;font-weight:bold;letter-spacing:2px}h1{font-size:clamp(36px,6vw,62px);line-height:1.1;margin:18px 0}h1 span{color:var(--green)}
+.hero p,.muted{color:var(--muted)}.btn{display:inline-block;background:var(--green);color:#06140e;padding:12px 20px;border-radius:8px;font-weight:bold;margin-top:22px}
+.hero-card{background:linear-gradient(145deg,#142c42,#101c2d);border:1px solid var(--border);padding:25px;border-radius:18px}.hero-card h3{margin-bottom:15px}
+.market-mini{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--border)}.market-mini:last-of-type{border:0}
+#status,#last-updated{font-size:12px;color:var(--muted);margin-top:12px}section{padding:55px 0}.section-title{font-size:clamp(25px,4vw,32px);margin-bottom:8px}.section-desc{color:var(--muted);margin-bottom:25px}
+.market-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:var(--panel);border:1px solid var(--border);border-radius:13px;padding:19px}
+.coin-top{display:flex;justify-content:space-between;gap:8px}.coin-name{color:var(--muted);font-size:13px}.coin-symbol{font-size:11px;background:#1b2b40;border-radius:20px;padding:2px 8px}
+.price{font-size:clamp(20px,3vw,25px);font-weight:bold;margin:9px 0 4px;overflow-wrap:anywhere}.change{font-size:13px}.positive{color:var(--green)}.negative{color:var(--red)}
+.notice{font-size:12px;color:var(--muted);margin-top:18px}.chart-panel{background:var(--panel);border:1px solid var(--border);border-radius:15px;padding:16px;overflow:hidden}
+.chart-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.chart-btn{background:#1b2b40;border:1px solid var(--border);color:var(--text);padding:8px 13px;border-radius:7px;cursor:pointer;font-size:13px}
+.chart-btn.active,.chart-btn:hover{background:var(--green);border-color:var(--green);color:#06140e}.chart-frame{width:100%;height:470px;border:0;border-radius:9px;background:#0b1422}
+.news-grid,.learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.news-card{min-height:205px;display:flex;flex-direction:column}.news-icon{font-size:29px;margin-bottom:12px}
+.news-card h3{font-size:18px;margin-bottom:9px}.news-card p,.learn-card p{color:var(--muted);font-size:14px}.news-card a{color:var(--green);margin-top:auto;padding-top:15px;font-size:13px}
+.learn-card h3{margin:12px 0 7px}.research{background:linear-gradient(130deg,#112c2b,#101c2d);border:1px solid #245447;padding:28px;border-radius:16px}
+.research ul{padding-left:20px;color:var(--muted);margin-top:12px}.research li{padding:5px 0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about-box{background:var(--panel);border:1px solid var(--border);border-radius:13px;padding:22px}.about-box p{color:var(--muted);margin-top:8px}
+footer{border-top:1px solid var(--border);padding:30px 0;color:var(--muted);text-align:center;font-size:13px}footer h3{color:var(--text)}
+@media(max-width:850px){.market-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr}.chart-frame{height:410px}}
+@media(max-width:650px){.nav{padding:14px 0}.nav nav{gap:11px}.news-grid,.learn-grid,.about-grid{grid-template-columns:1fr}.hero{padding-top:45px}section{padding:42px 0}.chart-frame{height:350px}}
+@media(max-width:380px){.market-grid{grid-template-columns:1fr}.logo{font-size:17px}}
 </style>
 </head>
 <body>
-
-<header>
- <div class="container nav">
-  <a class="logo" href="#">ADAM <span>CRYPTO NEWS</span></a>
-  <nav>
-   <a href="#home">Home</a>
-   <a href="#markets">Markets</a>
-   <a href="#news">News</a>
-   <a href="#learn">Education</a>
-   <a href="#research">Research</a>
-  </nav>
- </div>
-</header>
-
+<header><div class="container nav">
+<a class="logo" href="#home">ADAM <span>CRYPTO NEWS</span></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#markets">Markets</a><a href="#charts">Charts</a><a href="#news">News</a><a href="#learn">Education</a><a href="#research">Research</a><a href="#about">About</a></nav>
+</div></header>
 <main>
-<section class="hero" id="home">
- <div class="container hero-grid">
-  <div>
-   <div class="tag">YOUR CRYPTO INFORMATION HUB</div>
-   <h1>Understand Crypto.<br>Follow <span>The Future.</span></h1>
-   <p>
-    Explore cryptocurrency markets, Bitcoin news,
-    trading knowledge, token research and blockchain
-    technology — all in one place.
-   </p>
-   <a class="btn" href="#markets">Explore Crypto Markets →</a>
-  </div>
-  <div class="hero-card">
-   <h3>📊 Market Overview</h3>
-   <div class="market-mini">
-    <span>₿ Bitcoin</span><strong id="hero-btc">Loading...</strong>
-   </div>
-   <div class="market-mini">
-    <span>Ξ Ethereum</span><strong id="hero-eth">Loading...</strong>
-   </div>
-   <div class="market-mini">
-    <span>◎ Solana</span><strong id="hero-sol">Loading...</strong>
-   </div>
-   <p id="status">Connecting to market data...</p>
-  </div>
- </div>
-</section>
+<section class="hero" id="home"><div class="container hero-grid"><div>
+<div class="tag">YOUR CRYPTO INFORMATION HUB</div><h1>Understand Crypto.<br>Follow <span>The Future.</span></h1>
+<p>Explore cryptocurrency markets, Bitcoin news, trading knowledge, token research and blockchain technology — all in one place.</p>
+<a class="btn" href="#markets">Explore Crypto Markets →</a></div>
+<div class="hero-card"><h3>📊 Market Overview</h3>
+<div class="market-mini"><span>₿ Bitcoin</span><strong id="hero-btc">Loading...</strong></div>
+<div class="market-mini"><span>Ξ Ethereum</span><strong id="hero-eth">Loading...</strong></div>
+<div class="market-mini"><span>◎ Solana</span><strong id="hero-sol">Loading...</strong></div>
+<div class="market-mini"><span>◆ BNB</span><strong id="hero-bnb">Loading...</strong></div>
+<p id="status" role="status" aria-live="polite">Connecting to live market data...</p></div></div></section>
 
-<section id="markets">
- <div class="container">
-  <h2 class="section-title">Crypto Market Prices</h2>
-  <p class="section-desc">
-   Cryptocurrency prices in US dollars. Data provided by CoinGecko.
-  </p>
-  <div class="market-grid">
-   <div class="card">
-    <div class="coin-name">Bitcoin · BTC</div>
-    <div class="price" id="btc-price">Loading...</div>
-    <div class="change" id="btc-change">--</div>
-   </div>
-   <div class="card">
-    <div class="coin-name">Ethereum · ETH</div>
-    <div class="price" id="eth-price">Loading...</div>
-    <div class="change" id="eth-change">--</div>
-   </div>
-   <div class="card">
-    <div class="coin-name">Solana · SOL</div>
-    <div class="price" id="sol-price">Loading...</div>
-    <div class="change" id="sol-change">--</div>
-   </div>
-   <div class="card">
-    <div class="coin-name">BNB · BNB</div>
-    <div class="price" id="bnb-price">Loading...</div>
-    <div class="change" id="bnb-change">--</div>
-   </div>
-  </div>
-  <p class="notice">Prices are indicative and may be delayed. Always verify before making financial decisions.</p>
- </div>
-</section>
+<section id="markets"><div class="container"><h2 class="section-title">Crypto Market Prices</h2>
+<p class="section-desc">Live prices and 24-hour changes for selected cryptocurrencies, supplied by Binance market data.</p>
+<div class="market-grid">
+<article class="card"><div class="coin-top"><span class="coin-name">Bitcoin</span><span class="coin-symbol">BTC</span></div><div class="price" id="btc-price">Loading...</div><div class="change" id="btc-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">Ethereum</span><span class="coin-symbol">ETH</span></div><div class="price" id="eth-price">Loading...</div><div class="change" id="eth-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">Solana</span><span class="coin-symbol">SOL</span></div><div class="price" id="sol-price">Loading...</div><div class="change" id="sol-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">BNB</span><span class="coin-symbol">BNB</span></div><div class="price" id="bnb-price">Loading...</div><div class="change" id="bnb-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">XRP</span><span class="coin-symbol">XRP</span></div><div class="price" id="xrp-price">Loading...</div><div class="change" id="xrp-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">Dogecoin</span><span class="coin-symbol">DOGE</span></div><div class="price" id="doge-price">Loading...</div><div class="change" id="doge-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">Cardano</span><span class="coin-symbol">ADA</span></div><div class="price" id="ada-price">Loading...</div><div class="change" id="ada-change">--</div></article>
+<article class="card"><div class="coin-top"><span class="coin-name">Chainlink</span><span class="coin-symbol">LINK</span></div><div class="price" id="link-price">Loading...</div><div class="change" id="link-change">--</div></article>
+</div><p id="last-updated">Waiting for the first market update...</p>
+<p class="notice">Prices are indicative, may be delayed or unavailable, and are not investment advice. Verify market data before making decisions.</p></div></section>
 
-<section id="news">
- <div class="container">
-  <h2 class="section-title">Crypto News & Updates</h2>
-  <p class="section-desc">
-   Follow trusted sources for cryptocurrency and blockchain developments.
-  </p>
-  <div class="news-grid">
-   <article class="card news-card">
-    <div class="news-icon">₿</div>
-    <h3>Bitcoin News</h3>
-    <p>Follow Bitcoin network developments, adoption, market news and updates.</p>
-    <a href="https://www.coindesk.com/" target="_blank" rel="noopener">Read Bitcoin news →</a>
-   </article>
-   <article class="card news-card">
-    <div class="news-icon">⛓️</div>
-    <h3>Blockchain Technology</h3>
-    <p>Discover blockchain innovations, smart contracts and decentralized applications.</p>
-    <a href="https://ethereum.org/en/" target="_blank" rel="noopener">Explore Ethereum →</a>
-   </article>
-   <article class="card news-card">
-    <div class="news-icon">📈</div>
-    <h3>Crypto Market Updates</h3>
-    <p>Keep up with market movements, digital assets and industry developments.</p>
-    <a href="https://cointelegraph.com/" target="_blank" rel="noopener">Read market news →</a>
-   </article>
-  </div>
- </div>
-</section>
+<section id="charts"><div class="container"><h2 class="section-title">Professional Market Charts</h2>
+<p class="section-desc">Explore price action and technical indicators. Select a market to change the chart.</p>
+<div class="chart-panel"><div class="chart-toolbar" aria-label="Choose chart market">
+<button class="chart-btn active" data-symbol="BINANCE:BTCUSDT">BTC / USDT</button><button class="chart-btn" data-symbol="BINANCE:ETHUSDT">ETH / USDT</button><button class="chart-btn" data-symbol="BINANCE:SOLUSDT">SOL / USDT</button><button class="chart-btn" data-symbol="BINANCE:BNBUSDT">BNB / USDT</button>
+</div>
+<iframe id="trading-chart" class="chart-frame" title="Interactive cryptocurrency market chart" loading="lazy" src="https://s.tradingview.com/widgetembed/?symbol=BINANCE%3ABTCUSDT&interval=60&hidesidetoolbar=0&symboledit=1&saveimage=0&toolbarbg=%23080f1c&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=en"></iframe>
+<p class="notice">Chart supplied by TradingView. It requires an internet connection and may not load in some in-app browsers.</p></div></div></section>
 
-<section id="learn">
- <div class="container">
-  <h2 class="section-title">Trading & Crypto Education</h2>
-  <p class="section-desc">Build your knowledge one lesson at a time.</p>
-  <div class="learn-grid">
-   <article class="card learn-card">
-    <div class="news-icon">📚</div>
-    <h3>Trading Basics</h3>
-    <p>Understand trading pairs, market orders, limit orders, support and resistance.</p>
-   </article>
-   <article class="card learn-card">
-    <div class="news-icon">🔍</div>
-    <h3>Token Fundamentals</h3>
-    <p>Learn token supply, market capitalization, tokenomics and project research.</p>
-   </article>
-   <article class="card learn-card">
-    <div class="news-icon">⛓️</div>
-    <h3>Blockchain Learning</h3>
-    <p>Understand decentralization, consensus mechanisms, wallets and smart contracts.</p>
-   </article>
-  </div>
- </div>
-</section>
+<section id="news"><div class="container"><h2 class="section-title">Crypto News & Updates</h2>
+<p class="section-desc">Visit established crypto publications for their latest reporting. Links open the publishers' live news pages.</p>
+<div class="news-grid">
+<article class="card news-card"><div class="news-icon">₿</div><h3>Bitcoin & Digital Assets</h3><p>Follow Bitcoin developments, adoption, regulation and digital-asset markets.</p><a href="https://www.coindesk.com/" target="_blank" rel="noopener noreferrer">Latest CoinDesk coverage →</a></article>
+<article class="card news-card"><div class="news-icon">🌐</div><h3>Crypto Industry News</h3><p>Read reporting on exchanges, blockchain companies, policy and market developments.</p><a href="https://cointelegraph.com/" target="_blank" rel="noopener noreferrer">Latest Cointelegraph coverage →</a></article>
+<article class="card news-card"><div class="news-icon">📊</div><h3>Market Data & Research</h3><p>Explore cryptocurrency prices, rankings, market data and asset information.</p><a href="https://www.coingecko.com/" target="_blank" rel="noopener noreferrer">Explore CoinGecko →</a></article>
+</div></div></section>
 
-<section id="research">
- <div class="container">
-  <div class="research">
-   <div class="tag">RESEARCH BEFORE YOU INVEST</div>
-   <h2 class="section-title">How to Research a Crypto Token</h2>
-   <p class="muted">A simple checklist for understanding a cryptocurrency project.</p>
-   <ul>
-    <li>Understand the project's purpose and utility.</li>
-    <li>Check total supply and circulating supply.</li>
-    <li>Study token distribution and vesting schedules.</li>
-    <li>Investigate the development team and community.</li>
-    <li>Review blockchain activity and liquidity.</li>
-    <li>Understand the risks before making a decision.</li>
-   </ul>
-  </div>
- </div>
-</section>
+<section id="learn"><div class="container"><h2 class="section-title">Trading & Crypto Education</h2><p class="section-desc">Build your knowledge one lesson at a time.</p>
+<div class="learn-grid">
+<article class="card learn-card"><div class="news-icon">📚</div><h3>Trading Basics</h3><p>Understand trading pairs, market orders, limit orders, support, resistance and risk management.</p></article>
+<article class="card learn-card"><div class="news-icon">🔍</div><h3>Token Fundamentals</h3><p>Learn token supply, market capitalization, tokenomics, project utility and research methods.</p></article>
+<article class="card learn-card"><div class="news-icon">⛓️</div><h3>Blockchain Learning</h3><p>Understand decentralization, consensus mechanisms, wallets and smart contracts.</p></article>
+</div></div></section>
+
+<section id="research"><div class="container"><div class="research">
+<div class="tag">RESEARCH BEFORE YOU INVEST</div><h2 class="section-title">How to Research a Crypto Token</h2>
+<p class="muted">Use this checklist to investigate a cryptocurrency project before making a decision.</p>
+<ul><li>Understand the project's purpose, product and real-world utility.</li><li>Check total supply, circulating supply and fully diluted valuation.</li><li>Study token distribution, unlock schedules and vesting.</li><li>Investigate the development team, governance and community.</li><li>Review on-chain activity, liquidity, security and competition.</li><li>Identify risks and never invest money you cannot afford to lose.</li></ul>
+</div></div></section>
+
+<section id="about"><div class="container"><h2 class="section-title">About Adam Crypto News</h2><p class="section-desc">A learning-focused destination for people who want to understand the crypto market.</p>
+<div class="about-grid"><div class="about-box"><h3>Our Mission</h3><p>To make cryptocurrency markets, blockchain technology and token research easier to understand through clear educational content and useful market resources.</p></div>
+<div class="about-box"><h3>Our Approach</h3><p>Learn first, research carefully and manage risk. Adam Crypto News is an educational information platform, not a signal service or financial adviser.</p></div></div></div></section>
 </main>
+<footer><div class="container"><h3>ADAM <span class="green">CRYPTO NEWS</span></h3><p>Trade • Learn • Understand</p>
+<p class="notice">Educational information only. Nothing on this website is financial advice or a recommendation to buy or sell. Cryptocurrency is volatile and involves risk.</p>
+<p style="margin-top:15px">© <span id="year"></span> Adam Crypto News. All rights reserved.</p></div></footer>
 
-<footer>
- <div class="container">
-  <h3>ADAM <span style="color:#16c784">CRYPTO NEWS</span></h3>
-  <p>Trade • Learn • Understand</p>
-  <p class="notice">
-   Educational information only. Nothing on this website
-   is financial advice or a recommendation to buy or sell.
-   Cryptocurrency involves risk.
-  </p>
-  <p style="margin-top:15px">© 2026 Adam Crypto News. All rights reserved.</p>
- </div>
-</footer>
-
-  <script>
-    
-const coins = [
-  { symbol: "BTCUSDT", key: "btc" },
-  { symbol: "ETHUSDT", key: "eth" },
-  { symbol: "SOLUSDT", key: "sol" },
-  { symbol: "BNBUSDT", key: "bnb" }
+<script>
+"use strict";
+const coins=[
+ {symbol:"BTCUSDT",key:"btc"},{symbol:"ETHUSDT",key:"eth"},{symbol:"SOLUSDT",key:"sol"},{symbol:"BNBUSDT",key:"bnb"},
+ {symbol:"XRPUSDT",key:"xrp"},{symbol:"DOGEUSDT",key:"doge"},{symbol:"ADAUSDT",key:"ada"},{symbol:"LINKUSDT",key:"link"}
 ];
-
-function money(value) {
-  return new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    maximumFractionDigits: 2
-  }).format(value);
+const money=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2});
+async function loadPrices(){
+ const status=document.getElementById("status"),updated=document.getElementById("last-updated");
+ try{
+  const symbols=JSON.stringify(coins.map(coin=>coin.symbol));
+  const url="https://data-api.binance.vision/api/v3/ticker/24hr?symbols="+encodeURIComponent(symbols);
+  const response=await fetch(url,{cache:"no-store"});
+  if(!response.ok)throw new Error("Market data request failed: "+response.status);
+  const tickers=await response.json();
+  if(!Array.isArray(tickers))throw new Error("Unexpected market data response");
+  const tickerMap=new Map(tickers.map(ticker=>[ticker.symbol,ticker]));
+  let count=0;
+  coins.forEach(coin=>{
+   const ticker=tickerMap.get(coin.symbol);if(!ticker)return;
+   const price=Number(ticker.lastPrice),change=Number(ticker.priceChangePercent);
+   if(!Number.isFinite(price)||!Number.isFinite(change))return;
+   const priceEl=document.getElementById(coin.key+"-price");
+   const changeEl=document.getElementById(coin.key+"-change");
+   const heroEl=document.getElementById("hero-"+coin.key);
+   if(priceEl)priceEl.textContent=money.format(price);
+   if(changeEl){changeEl.textContent=(change>=0?"+":"")+change.toFixed(2)+"% (24h)";changeEl.className="change "+(change>=0?"positive":"negative");}
+   if(heroEl)heroEl.textContent=money.format(price);
+   count++;
+  });
+  const time=new Date().toLocaleTimeString();
+  status.textContent=count?"Live prices updated: "+time+" | Binance":"No selected market prices were available.";
+  updated.textContent="Last updated: "+time+" · "+count+" of "+coins.length+" markets loaded";
+ }catch(error){
+  status.textContent="Unable to load prices right now. Please refresh later.";
+  updated.textContent="Market data is temporarily unavailable. Please try again later.";
+  console.error("Adam Crypto News market data:",error);
+ }
 }
-
-async function loadPrices() {
-  const status = document.getElementById("status");
-
-  try {
-    const symbols = JSON.stringify(
-      coins.map(coin => coin.symbol)
-    );
-
-    const url =
-      "https://data-api.binance.vision/api/v3/ticker/24hr?symbols=" +
-      encodeURIComponent(symbols);
-
-    const response = await fetch(url);
-
-    if (!response.ok) {
-      throw new Error("Market data unavailable");
-    }
-
-    const tickers = await response.json();
-
-    tickers.forEach(ticker => {
-      const coin = coins.find(
-        item => item.symbol === ticker.symbol
-      );
-
-      if (!coin) return;
-
-      const price = Number(ticker.lastPrice);
-      const change = Number(ticker.priceChangePercent);
-
-      if (!Number.isFinite(price) ||
-          !Number.isFinite(change)) return;
-
-      const priceEl = document.getElementById(
-        coin.key + "-price"
-      );
-
-      const changeEl = document.getElementById(
-        coin.key + "-change"
-      );
-
-      if (priceEl) priceEl.textContent = money(price);
-
-      if (changeEl) {
-        changeEl.textContent =
-          (change >= 0 ? "+" : "") +
-          change.toFixed(2) + "% (24h)";
-
-        changeEl.className =
-          "change " +
-          (change >= 0 ? "positive" : "negative");
-      }
-
-      const hero = document.getElementById(
-        "hero-" + coin.key
-      );
-
-      if (hero && coin.key !== "bnb") {
-        hero.textContent = money(price);
-      }
-    });
-
-    status.textContent =
-      "Live prices updated: " +
-      new Date().toLocaleTimeString() +
-      " | Binance";
-
-  } catch (error) {
-    status.textContent =
-      "Unable to load prices. Please refresh later.";
-
-    console.error(error);
-  }
-}
-
-loadPrices();
-setInterval(loadPrices, 60000);
+document.querySelectorAll(".chart-btn").forEach(button=>{
+ button.addEventListener("click",()=>{
+  const symbol=encodeURIComponent(button.dataset.symbol);
+  document.getElementById("trading-chart").src="https://s.tradingview.com/widgetembed/?symbol="+symbol+"&interval=60&hidesidetoolbar=0&symboledit=1&saveimage=0&toolbarbg=%23080f1c&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=en";
+  document.querySelectorAll(".chart-btn").forEach(item=>item.classList.toggle("active",item===button));
+ });
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+loadPrices();setInterval(loadPrices,60000);
 </script>
-</body>
-</html>
+</body></html>
+  
